@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  color: #333;
+}
+
+/* Main container */
+main {
+  background-color: #fff;
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+/* Input container */
+#container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+label {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.user-input {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 250px;
+  margin: 0 auto;
+}
+
+/* Button styling */
+#purchase-btn {
+  padding: 10px 20px;
+  background-color: #0074D9;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  max-width: 150px;
+  margin: 10px auto 0;
+}
+
+#purchase-btn:hover {
+  background-color: #005fa3;
+}
+
+/* Display sections */
+#change-due,
+#price,
+#register {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+  line-height: 1.6;
+}
+
+/* Paragraphs inside results */
+#change-due p,
+#price p,
+#register p {
+  margin-bottom: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 500px) {
+  main {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  #purchase-btn {
+    width: 100%;
+  }
+
+  .user-input {
+    width: 100%;
+  }
+}
